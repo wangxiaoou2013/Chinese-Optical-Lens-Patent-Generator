@@ -1,0 +1,26 @@
+# Output files
+output/
+charts/
+patent_charts/
+
+# Example data
+zmx_file/
+patent_example/
+figure_example/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Test / temporary files
+*_test.txt
+*_output.txt
+
+# IDE / Claude
+.claude/
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
